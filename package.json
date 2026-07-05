@@ -1,0 +1,13 @@
+{
+	"dependencies": {
+		"discord.js": "^14.16.3",
+		"fluxxwave": "file:",
+		"Fluxxwave": "file:",
+		"magmastream": "2.6.0-beta.4",
+		"shoukaku": "github:shipgirlproject/Shoukaku#master"
+	},
+	"main": "bot.mjs",
+	"name": "fluxxwave",
+	"version": "2.2.0",
+	"type": "module"
+}
